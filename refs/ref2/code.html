@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Membership | LITHE FIT NEST</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Hanken+Grotesk:wght@400;500&amp;family=Space+Grotesk:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;family=Montserrat:wght@100..900&amp;family=Space+Grotesk:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config Verbatim -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-container-low": "#1c1b1b",
+                    "inverse-primary": "#735c00",
+                    "primary-fixed-dim": "#e9c349",
+                    "surface-container": "#201f1f",
+                    "primary-container": "#d4af37",
+                    "error-container": "#93000a",
+                    "on-error": "#690005",
+                    "surface-container-high": "#2a2a2a",
+                    "on-primary": "#3c2f00",
+                    "on-primary-fixed-variant": "#574500",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary": "#313030",
+                    "surface-container-highest": "#353534",
+                    "on-tertiary-container": "#434546",
+                    "outline": "#99907c",
+                    "secondary-container": "#474746",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-surface-variant": "#d0c5af",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "inverse-on-surface": "#313030",
+                    "surface": "#131313",
+                    "on-secondary-container": "#b7b5b4",
+                    "surface-dim": "#131313",
+                    "surface-variant": "#353534",
+                    "tertiary-fixed": "#e2e2e2",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "outline-variant": "#4d4635",
+                    "tertiary-container": "#b2b3b3",
+                    "on-primary-container": "#554300",
+                    "on-primary-fixed": "#241a00",
+                    "background": "#131313",
+                    "error": "#ffb4ab",
+                    "secondary": "#c8c6c5",
+                    "primary": "#f2ca50",
+                    "on-background": "#e5e2e1",
+                    "surface-tint": "#e9c349",
+                    "surface-bright": "#393939",
+                    "tertiary": "#cecece",
+                    "surface-container-lowest": "#0e0e0e",
+                    "secondary-fixed": "#e5e2e1",
+                    "inverse-surface": "#e5e2e1",
+                    "on-tertiary": "#2f3131",
+                    "on-surface": "#e5e2e1",
+                    "primary-fixed": "#ffe088",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "secondary-fixed-dim": "#c8c6c5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "section-gap": "160px",
+                    "margin-mobile": "24px",
+                    "gutter": "32px",
+                    "container-max": "1440px",
+                    "margin-desktop": "80px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Montserrat"],
+                    "body-md": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "display-lg": ["Montserrat"],
+                    "label-caps": ["Space Grotesk"],
+                    "headline-xl": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg": ["80px", {"lineHeight": "90px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(40px);
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            border-left: 1px solid rgba(255, 255, 255, 0.2);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gold-rim {
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .gold-glow {
+            box-shadow: 0 0 40px rgba(212, 175, 55, 0.08);
+        }
+        .primary-btn-hover:hover {
+            box-shadow: 0 0 20px rgba(242, 202, 80, 0.4);
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #131313; }
+        ::-webkit-scrollbar-thumb { background: #353534; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_0_rgba(212,175,55,0.05)]">
+<div class="flex justify-between items-center px-margin-desktop py-6 max-w-container-max mx-auto">
+<div class="font-headline-lg text-headline-lg font-bold text-primary tracking-tighter">LITHE FIT NEST</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="font-label-caps text-label-caps text-on-surface/70 hover:text-primary transition-colors" href="#">Philosophy</a>
+<a class="font-label-caps text-label-caps text-on-surface/70 hover:text-primary transition-colors" href="#">Facilities</a>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1" href="#">Membership</a>
+<a class="font-label-caps text-label-caps text-on-surface/70 hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full font-label-caps text-label-caps font-bold active:scale-95 duration-200 primary-btn-hover transition-all">
+                Join Now
+            </button>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="relative px-margin-desktop max-w-container-max mx-auto mb-20 overflow-hidden">
+
+<div class="py-20 text-center md:text-left">
+<span class="inline-block py-1 px-3 mb-6 bg-primary/10 border border-primary/30 rounded-full font-label-caps text-label-caps text-primary">SELECT YOUR STATUS</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 uppercase leading-tight">Elevate Your <br/><span class="text-primary italic">Existence</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Precision-engineered fitness environments for those who treat performance as high art. Choose your tier of transformation.</p>
+</div>
+</section>
+<!-- Pricing Bento Grid -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Per Session - Single Entry -->
+<div class="md:col-span-4 glass-card p-10 flex flex-col justify-between group hover:gold-rim transition-all duration-500 rounded-xl">
+<div>
+<div class="flex justify-between items-start mb-12">
+<h3 class="font-headline-lg text-headline-lg">Trial</h3>
+<span class="material-symbols-outlined text-primary" data-icon="token">token</span>
+</div>
+<div class="mb-8">
+<span class="font-display-lg text-[48px] leading-none">₹500</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant block mt-2">PER SESSION</span>
+</div>
+<ul class="space-y-4 mb-12">
+<li class="flex items-center gap-3 font-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="check_circle">check_circle</span> Single session access
+                            </li>
+<li class="flex items-center gap-3 font-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="check_circle">check_circle</span> Locker access
+                            </li>
+</ul>
+</div>
+<button class="w-full border border-primary/40 py-4 font-label-caps text-label-caps uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">Get Pass</button>
+</div>
+<!-- Yearly - Elite Focus -->
+<div class="md:col-span-8 glass-card p-12 relative overflow-hidden group gold-rim gold-glow rounded-xl">
+<div class="absolute top-0 right-0 p-8">
+<span class="bg-primary text-on-primary px-4 py-1 font-label-caps text-[10px] font-bold rounded-full">ELITE STATUS</span>
+</div>
+<div class="grid md:grid-cols-2 gap-12 h-full items-center">
+<div>
+<h3 class="font-display-lg text-[40px] mb-4">YEARLY</h3>
+<div class="mb-8">
+<span class="font-display-lg text-display-lg text-primary">₹19,999</span>
+<p class="font-label-caps text-label-caps text-on-surface-variant tracking-widest mt-2 uppercase">Infinite Transformation</p>
+</div>
+<ul class="grid grid-cols-1 gap-4 mb-10">
+<li class="flex items-center gap-3 font-body-md">
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span> Complimentary Personal Training (4 Sessions)
+                                </li>
+<li class="flex items-center gap-3 font-body-md">
+<span class="material-symbols-outlined text-primary" data-icon="lock" data-weight="fill">lock</span> Permanent Premium Locker
+                                </li>
+<li class="flex items-center gap-3 font-body-md">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span> Priority Changing Room Access
+                                </li>
+<li class="flex items-center gap-3 font-body-md">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span> Guest Passes (5 Annually)
+                                </li>
+</ul>
+<button class="bg-primary text-on-primary px-12 py-5 font-label-caps text-label-caps font-bold uppercase tracking-widest active:scale-95 duration-200 primary-btn-hover transition-all">Join the Nest</button>
+</div>
+<div class="hidden md:block relative h-full rounded-xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-700">
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-contrast photograph of a luxury gym interior at night. Glowing gold LED strips line the dark obsidian walls. Professional athletes are captured in motion, mid-workout, within a minimalist, architectural fitness space. The lighting is moody and dramatic, emphasizing muscle definition and metallic finishes of premium equipment. 8k resolution, editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGCjBApM3BbAvX7xm6sBd71zF-inQ7ABRHfh0JeMIu_C_MjtYVGXmRdz6ZGNxkIN88XMwPaQIpXX6R1zU1LzvJj-OQcvFTmcNZnklITarBQA5JfMNhQrKw9GEm0FfEXNb--oWDHUDl4l9r3VDuy7yoMuVr6VYhP-hyoh3FTzydLr39IUg2Av__y8s9Qr8MP_qMjj_28zuDpFhOjH_N7cGeIFsC2NRUy_r_thz41AqUrAlpmK7-IHBdjefUGtMrWQQ38Y-VOipNp7Mb"/>
+</div>
+</div>
+</div>
+<!-- Monthly, Quarterly, Half-Yearly Row -->
+<div class="md:col-span-4 glass-card p-10 rounded-xl hover:gold-rim transition-all duration-300">
+<h3 class="font-headline-lg text-headline-lg mb-6">Monthly</h3>
+<div class="mb-8">
+<span class="font-headline-xl text-headline-xl">₹3,499</span>
+<span class="text-on-surface-variant font-body-md ml-2">/ month</span>
+</div>
+<p class="text-on-surface-variant mb-8">Foundation for discipline. Access to all standard equipment and locker facilities.</p>
+<button class="w-full py-4 border border-white/10 font-label-caps text-label-caps hover:bg-white/5 transition-all">Select Plan</button>
+</div>
+<div class="md:col-span-4 glass-card p-10 rounded-xl hover:gold-rim transition-all duration-300 border-primary/20">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline-lg text-headline-lg">Quarterly</h3>
+<span class="text-primary font-label-caps text-[10px] border border-primary/30 px-2 py-1 rounded">POPULAR</span>
+</div>
+<div class="mb-8">
+<span class="font-headline-xl text-headline-xl">₹8,999</span>
+<span class="text-on-surface-variant font-body-md ml-2">/ quarter</span>
+</div>
+<p class="text-on-surface-variant mb-8">Sustain the momentum. Includes one complimentary fitness assessment and orientation.</p>
+<button class="w-full py-4 bg-white/5 font-label-caps text-label-caps hover:bg-white/10 transition-all">Select Plan</button>
+</div>
+<div class="md:col-span-4 glass-card p-10 rounded-xl hover:gold-rim transition-all duration-300">
+<h3 class="font-headline-lg text-headline-lg mb-6">Half-Yearly</h3>
+<div class="mb-8">
+<span class="font-headline-xl text-headline-xl">₹13,999</span>
+<span class="text-on-surface-variant font-body-md ml-2">/ 6 mo</span>
+</div>
+<p class="text-on-surface-variant mb-8">Dedicated progress. High-value commitment with enhanced locker availability.</p>
+<button class="w-full py-4 border border-white/10 font-label-caps text-label-caps hover:bg-white/5 transition-all">Select Plan</button>
+</div>
+</div>
+</section>
+<!-- Special Offers Section -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="font-headline-xl text-headline-xl uppercase tracking-tight mb-4">Special Offers</h2>
+<p class="text-on-surface-variant font-body-lg">Exclusive opportunities for our community circles.</p>
+</div>
+<div class="w-full md:w-1/3 h-[1px] bg-white/10 hidden md:block"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Family Pack -->
+<div class="group relative bg-on-surface-variant/5 border border-white/5 p-12 overflow-hidden rounded-xl">
+<div class="absolute -right-10 -bottom-10 opacity-5 group-hover:opacity-10 transition-opacity duration-700">
+<span class="material-symbols-outlined text-[200px]" data-icon="groups">groups</span>
+</div>
+<div class="relative z-10">
+<span class="font-label-caps text-label-caps text-primary block mb-4">COLLECTIVE STRENGTH</span>
+<h3 class="font-headline-xl text-headline-xl mb-6">Family Pack: <span class="text-primary italic">20% OFF</span></h3>
+<p class="font-body-md text-on-surface-variant max-w-md mb-10">Forge bonds through sweat. Valid for groups of 3 or more immediate family members joining together.</p>
+<button class="flex items-center gap-4 font-label-caps text-label-caps text-primary hover:gap-6 transition-all">
+                            CLAIM BENEFIT <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Student Pack -->
+<div class="group relative bg-primary/5 border border-primary/10 p-12 overflow-hidden rounded-xl">
+<div class="absolute -right-10 -bottom-10 opacity-5 group-hover:opacity-10 transition-opacity duration-700">
+<span class="material-symbols-outlined text-[200px]" data-icon="school">school</span>
+</div>
+<div class="relative z-10">
+<span class="font-label-caps text-label-caps text-primary block mb-4">FUTURE ELITE</span>
+<h3 class="font-headline-xl text-headline-xl mb-6">Student Pack: <span class="text-primary italic">25% OFF</span></h3>
+<p class="font-body-md text-on-surface-variant max-w-md mb-10">Performance meets academics. Available for active students with a valid institutional identity card.</p>
+<button class="flex items-center gap-4 font-label-caps text-label-caps text-primary hover:gap-6 transition-all">
+                            CLAIM BENEFIT <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Matrix -->
+<section class="bg-surface-container-lowest py-section-gap border-t border-white/5">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-20">
+<div class="flex flex-col items-center text-center md:items-start md:text-left">
+<div class="w-16 h-16 rounded-full glass-card flex items-center justify-center mb-8 gold-rim">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="fitness_center">fitness_center</span>
+</div>
+<h4 class="font-headline-lg text-headline-lg mb-4">Personal Training</h4>
+<p class="text-on-surface-variant leading-relaxed">Tailored biomechanical coaching to optimize every rep and ensure peak physiological adaptation under expert guidance.</p>
+</div>
+<div class="flex flex-col items-center text-center md:items-start md:text-left">
+<div class="w-16 h-16 rounded-full glass-card flex items-center justify-center mb-8 gold-rim">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="lock">lock</span>
+</div>
+<h4 class="font-headline-lg text-headline-lg mb-4">Secure Lockers</h4>
+<p class="text-on-surface-variant leading-relaxed">State-of-the-art biometric security for your personal effects, allowing you to focus entirely on your mental and physical flow.</p>
+</div>
+<div class="flex flex-col items-center text-center md:items-start md:text-left">
+<div class="w-16 h-16 rounded-full glass-card flex items-center justify-center mb-8 gold-rim">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="spa">spa</span>
+</div>
+<h4 class="font-headline-lg text-headline-lg mb-4">Changing Rooms</h4>
+<p class="text-on-surface-variant leading-relaxed">Editorial-grade changing suites equipped with premium recovery amenities to bridge the gap between workout and world.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="relative h-[600px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A wide-angle interior shot of a sophisticated gym lounge area. Soft architectural lighting highlights minimalist leather seating, charcoal grey walls, and subtle gold accents. In the background, a glimpse of high-end strength training equipment creates an atmosphere of professional fitness and luxury comfort. Dark, cinematic mood with intentional lens flare." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBET-fSqizXD-jyTFCKkUuQ6N4P8Vcx5jLLE1ZH75e0riR4b_0jvtrahQiZPyOlL-YHeh_E3gQEXVs3yzpKsc9qCuoWAGSusmja8tPaiTUx2XE_4CpvCYLUg6y3BjUpeOQ8Bz9o0ybu8Ws8hNZNdtmm4JuYeTzX2oDtaWFt92LxUSg4WCmRg4ZSb3MB4TsBItk2uQ8y153tthDg1S80h3lDswPXkAGX_2X7P1xvlErQc5JlsO7gIyRwadMz0Rbo1GmrGKegPKbjtTgz"/>
+<div class="absolute inset-0 bg-background/80 backdrop-blur-sm"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg uppercase mb-10">Your Journey <span class="text-primary italic">Starts Now</span></h2>
+<button class="bg-primary text-on-primary px-16 py-6 font-label-caps text-label-caps font-bold uppercase tracking-[0.2em] rounded-full active:scale-95 duration-200 primary-btn-hover transition-all">
+                    Apply for Membership
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap border-t border-surface-container-highest bg-surface-container-lowest">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-4">
+<div class="font-headline-xl text-headline-xl font-bold text-primary mb-6">LITHE FIT NEST</div>
+<p class="text-on-surface-variant font-body-md max-w-xs">Crafting elite fitness experiences through architectural precision and scientific performance protocols.</p>
+</div>
+<div class="md:col-span-2 space-y-4">
+<h5 class="font-label-caps text-label-caps text-primary mb-6">EXPLORE</h5>
+<a class="block text-on-surface-variant hover:text-primary transition-colors" href="#">Philosophy</a>
+<a class="block text-on-surface-variant hover:text-primary transition-colors" href="#">Facilities</a>
+<a class="block text-on-surface-variant hover:text-primary transition-colors" href="#">Membership</a>
+</div>
+<div class="md:col-span-2 space-y-4">
+<h5 class="font-label-caps text-label-caps text-primary mb-6">CONNECT</h5>
+<a class="block text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="block text-on-surface-variant hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="block text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="md:col-span-4 space-y-4">
+<h5 class="font-label-caps text-label-caps text-primary mb-6">LOCATION</h5>
+<p class="text-on-surface-variant font-body-md">2/30/11, Ruby Avenue,<br/>Coimbatore, Tamil Nadu 641001</p>
+<div class="pt-6 text-[10px] tracking-widest text-on-surface-variant/50 uppercase">
+                    © 2024 LITHE FIT NEST. ALL RIGHTS RESERVED.
+                </div>
+</div>
+</div>
+</footer>
+<script>
+        // Subtle Parallax & Hover Interactions
+        document.addEventListener('mousemove', (e) => {
+            const cards = document.querySelectorAll('.glass-card');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                const cardX = (e.clientX - rect.left) / rect.width;
+                const cardY = (e.clientY - rect.top) / rect.height;
+                
+                if(cardX > 0 && cardX < 1 && cardY > 0 && cardY < 1) {
+                    card.style.background = `radial-gradient(circle at ${cardX * 100}% ${cardY * 100}%, rgba(242, 202, 80, 0.08), rgba(255, 255, 255, 0.03))`;
+                } else {
+                    card.style.background = 'rgba(255, 255, 255, 0.03)';
+                }
+            });
+        });
+
+        // Smooth Scroll Reveal
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>

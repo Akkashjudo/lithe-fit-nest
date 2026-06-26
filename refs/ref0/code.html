@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LITHE FIT NEST | Premium Luxury Fitness</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Hanken+Grotesk:wght@400;500&family=Space+Grotesk:wght@500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=Montserrat:wght@100..900&family=Space+Grotesk:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+            box-shadow: 0 0 40px rgba(212, 175, 55, 0.05);
+        }
+
+        .gold-rim {
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .gold-glow {
+            text-shadow: 0 0 20px rgba(242, 202, 80, 0.3);
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0e0e0e;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #353534;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d4af37;
+        }
+        
+        @keyframes subtle-zoom {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.05); }
+        }
+        .hero-bg {
+            animation: subtle-zoom 20s infinite alternate linear;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-container-low": "#1c1b1b",
+                    "inverse-primary": "#735c00",
+                    "primary-fixed-dim": "#e9c349",
+                    "surface-container": "#201f1f",
+                    "primary-container": "#d4af37",
+                    "error-container": "#93000a",
+                    "on-error": "#690005",
+                    "surface-container-high": "#2a2a2a",
+                    "on-primary": "#3c2f00",
+                    "on-primary-fixed-variant": "#574500",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary": "#313030",
+                    "surface-container-highest": "#353534",
+                    "on-tertiary-container": "#434546",
+                    "outline": "#99907c",
+                    "secondary-container": "#474746",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-surface-variant": "#d0c5af",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "inverse-on-surface": "#313030",
+                    "surface": "#131313",
+                    "on-secondary-container": "#b7b5b4",
+                    "surface-dim": "#131313",
+                    "surface-variant": "#353534",
+                    "tertiary-fixed": "#e2e2e2",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "outline-variant": "#4d4635",
+                    "tertiary-container": "#b2b3b3",
+                    "on-primary-container": "#554300",
+                    "on-primary-fixed": "#241a00",
+                    "background": "#131313",
+                    "error": "#ffb4ab",
+                    "secondary": "#c8c6c5",
+                    "primary": "#f2ca50",
+                    "on-background": "#e5e2e1",
+                    "surface-tint": "#e9c349",
+                    "surface-bright": "#393939",
+                    "tertiary": "#cecece",
+                    "surface-container-lowest": "#0e0e0e",
+                    "secondary-fixed": "#e5e2e1",
+                    "inverse-surface": "#e5e2e1",
+                    "on-tertiary": "#2f3131",
+                    "on-surface": "#e5e2e1",
+                    "primary-fixed": "#ffe088",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "secondary-fixed-dim": "#c8c6c5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.8rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "section-gap": "160px",
+                    "margin-mobile": "24px",
+                    "gutter": "32px",
+                    "container-max": "1440px",
+                    "margin-desktop": "80px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Montserrat"],
+                    "body-md": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "display-lg": ["Montserrat"],
+                    "label-caps": ["Space Grotesk"],
+                    "headline-xl": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg": ["80px", {"lineHeight": "90px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background selection:bg-primary/30 selection:text-primary overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_0_rgba(212,175,55,0.05)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<img alt="LITHE FIT NEST Logo" class="w-10 h-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACbrPtoxBqMUWrYhkpSoVTQeexhAnqj2A4-bVJ9XG30OKfrqjFFqU3mOiPRwom5Nd4RAQEZyr74uwT11ZpfO2LmY2x-IwYja3N3XDRocHtndJhhpVm4iJ_2kxsYTxmbT70KcbnCc1aks4cbikzRqZ6OGT9Ue9DLi5uK7WyF1rBk2__ldm7F1y_VhP_gaYd6NpfxQwKzNi3Yx5KOEm0qzDjJ-2Pn0ppLtid2inHu4y8KF-5xV0_z6H6NprRM7Ax30TQYBcRPct9PId0"/>
+<span class="font-headline-lg text-headline-lg font-bold text-primary tracking-tighter uppercase">LITHE FIT NEST</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-label-caps text-label-caps text-on-surface/70 hover:text-primary transition-colors uppercase" href="#about">Philosophy</a>
+<a class="font-label-caps text-label-caps text-on-surface/70 hover:text-primary transition-colors uppercase" href="#facilities">Facilities</a>
+<a class="font-label-caps text-label-caps text-on-surface/70 hover:text-primary transition-colors uppercase" href="#membership">Membership</a>
+<a class="font-label-caps text-label-caps text-on-surface/70 hover:text-primary transition-colors uppercase" href="#contact">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full font-label-caps text-label-caps font-bold hover:bg-primary/90 transition-all active:scale-95 duration-200 uppercase">
+                Join Now
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="hero-bg absolute inset-0 bg-cover bg-center bg-no-repeat" data-alt="A wide-angle, high-end commercial photograph of a luxury gym interior at night. The space features premium matte-black exercise equipment, polished dark wood floors, and floor-to-ceiling windows overlooking a glowing city skyline. Dramatic, low-key lighting highlights the metallic gold accents on the weight stacks and soft warm ambient glows. The atmosphere is sophisticated, elite, and cinematic, reminiscent of high-end boutique fitness advertising." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDFVxs3OPFSZnLu_p2uM4Ajlrww8M0ZSk_iWAnWUaldgGLwz8AQtT4xn2Yvgpk0SYljvySDD3bBxiMUC-N5Bbwb-lvuN5dI0hSOS7T7rmGu0xp3eIpGXrH4PQUEfGBLEUg3sONYT4d4so8xyxsjNanfBNfqyrwKVYxmWTHGipKSV4JHnceUlVB59WDdra88F5DRLU6ibmoe0mKEFwED7t02iYkknPqDOUyFUz82Gz6fJTmOsNVl6Xo1MOWX19OLhr7G-fesoPaIE6xn')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile max-w-4xl mx-auto">
+<span class="inline-block px-4 py-1.5 rounded-full border border-primary/30 bg-primary/10 text-primary font-label-caps text-label-caps tracking-widest uppercase mb-8">
+                The Pinnacle of Human Performance
+            </span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg gold-glow text-primary uppercase mb-10 leading-none">
+                Unleash Your <br/>Limitless Potential
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12">
+                Experience a sanctuary designed for those who view fitness as a form of high-performance art. Elite coaching, bespoke equipment, and uncompromising luxury.
+            </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<button class="bg-primary text-on-primary px-10 py-5 rounded-xl font-label-caps text-label-caps font-bold text-lg hover:shadow-[0_0_30px_rgba(242,202,80,0.4)] transition-all uppercase">
+                    Begin Your Journey
+                </button>
+<button class="border border-primary text-primary px-10 py-5 rounded-xl font-label-caps text-label-caps font-bold text-lg hover:bg-primary/10 transition-all uppercase">
+                    Explore Facility
+                </button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
+<span class="material-symbols-outlined text-primary text-4xl">expand_more</span>
+</div>
+</header>
+<!-- Philosophy Section (About) -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden" id="about">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/5 rounded-xl blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden glass-card gold-rim">
+<div class="w-full h-full bg-cover bg-center" data-alt="A close-up artistic portrait of a focused athlete performing a kettlebell swing in a dimly lit, high-end gym setting. Sharp side lighting catches the definition of muscles and sweat, rendered in high contrast black and gold tones. The background is blurred, showing soft golden bokeh from the gym's architectural lighting. The overall mood is intense, disciplined, and powerful, capturing the essence of elite physical performance." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDBdYoc8uP73qhsix1qmgVyBr56oQw1YNOWb7i8Bh9IoHpA3ECWVg9owbgYAUomXBaQTZXv8tL6dt4kXADAmw1iDzobUrgdhLbpBoczFHI01dfZQxKguH16JTPVAdiPvesd-v39O4QVJW_rEO45_7oyFRruFQ1Tb3o-kKxlGqKxbrknqmirKad4QXIBI2N45NOss5FUqi-7Z4SqJX82FFy7pJvDSSLHZZtrXTKCDD2WLg1XglbWlzJyYez49-jQuxtETs5ihAVLcHD4')"></div>
+</div>
+</div>
+<div class="space-y-10 md:pl-16">
+<div class="space-y-4">
+<h2 class="font-label-caps text-label-caps text-primary tracking-[0.3em] uppercase">Philosophy</h2>
+<h3 class="font-headline-xl text-headline-xl text-on-surface leading-tight">Architecture of Achievement</h3>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    At Lithe Fit Nest, we don't just provide a space for exercise; we provide an ecosystem for transformation. Every curve of our Technogym equipment, every beam of curated lighting, and every customized nutrition plan is meticulously designed to foster a mindset of excellence. 
+                </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    Our methodology combines physiological data with artisanal hospitality, ensuring that your pursuit of strength is as refined as it is rigorous. This is where high-fashion aesthetic meets high-intensity engineering.
+                </p>
+<div class="grid grid-cols-2 gap-8 pt-6">
+<div>
+<span class="block font-headline-lg text-headline-lg text-primary mb-1">Elite</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Coaching Standards</span>
+</div>
+<div>
+<span class="block font-headline-lg text-headline-lg text-primary mb-1">Bespoke</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Member Experience</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us (Bento Grid) -->
+<section class="py-section-gap bg-surface-container-lowest" id="facilities">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-24 max-w-2xl mx-auto">
+<h2 class="font-label-caps text-label-caps text-primary tracking-[0.3em] uppercase mb-4">The Nest Advantage</h2>
+<h3 class="font-headline-xl text-headline-xl text-on-surface">Precision in Every Detail</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 md:grid-rows-2 gap-6 h-full md:h-[800px]">
+<!-- Large Feature -->
+<div class="md:col-span-7 md:row-span-2 glass-card p-12 rounded-xl flex flex-col justify-end relative overflow-hidden group">
+<div class="absolute inset-0 z-0 opacity-40 group-hover:scale-105 transition-transform duration-1000 bg-cover bg-center" data-alt="A luxurious private training suite featuring advanced biometric monitoring screens and custom-designed dark-steel strength equipment. The lighting is focused and warm, highlighting the premium leather upholstery of the benches. In the corner, a minimalist hydration station with gold-finished taps is visible. The aesthetic is extremely clean and futuristic, blending high-tech fitness tools with five-star hotel interior design." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZJZX8_0f0AXlXUIukB8SNUq_FsHH-8F-IJ31Zja1KEdO1VjXbGqyvnI39v6YSa5c4z7n8L-9xEXkGdNeF0ow_8U8_ySxAbIFUM42CUZWj5gEWOG6m7FZplMOslXKZufMxu034lcOMhujslCeRwyNty71VtL3nVaess40F50fVmwux9af6ET-OZjH5U07hMLCAS-pnra50beo6iEB6SHgHqTgdKjOV0bPb-ygRSwm6c4R3Z0l6kGAU7znDCNF2iSjTfIXc5KPdVFWG')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent z-10"></div>
+<div class="relative z-20">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">workspace_premium</span>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mb-4">Owner-Supervised Excellence</h4>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Direct oversight from our founders ensures every session maintains the highest standards of scientific rigor and personal care.</p>
+</div>
+</div>
+<!-- Medium Feature -->
+<div class="md:col-span-5 md:row-span-1 glass-card p-10 rounded-xl flex flex-col justify-center border-l-4 border-l-primary/30">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">directions_car</span>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mb-2">Valet & Premium Parking</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Your elite experience begins before you even step inside. Dedicated secure parking for your peace of mind.</p>
+</div>
+<!-- Small Feature 1 -->
+<div class="md:col-span-2 md:row-span-1 glass-card p-8 rounded-xl text-center flex flex-col items-center justify-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4" data-weight="fill">spa</span>
+<h5 class="font-label-caps text-label-caps text-on-surface uppercase">Recovery Suite</h5>
+</div>
+<!-- Small Feature 2 -->
+<div class="md:col-span-3 md:row-span-1 glass-card p-8 rounded-xl text-center flex flex-col items-center justify-center relative overflow-hidden">
+<div class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-primary/20 text-primary text-[10px] font-bold">SMART</div>
+<span class="material-symbols-outlined text-primary text-5xl mb-4" data-weight="fill">biotech</span>
+<h5 class="font-label-caps text-label-caps text-on-surface uppercase">Biometric Tracking</h5>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end gap-10 mb-20">
+<div class="max-w-xl">
+<h2 class="font-label-caps text-label-caps text-primary tracking-[0.3em] uppercase mb-4">Success Stories</h2>
+<h3 class="font-headline-xl text-headline-xl text-on-surface">Transformations of the Elite</h3>
+</div>
+<div class="flex gap-4">
+<button class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center hover:border-primary text-white transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center hover:border-primary text-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="glass-card p-10 rounded-xl relative">
+<div class="absolute -top-6 left-10 w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold text-2xl">“</div>
+<div class="mb-10">
+<div class="flex gap-1 text-primary mb-6">
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic leading-relaxed">
+                        "The level of personalization at Lithe Fit Nest is unparalleled. They don't just count reps; they analyze my biometric data to optimize every minute of my training."
+                    </p>
+</div>
+<div class="flex items-center gap-4 border-t border-white/5 pt-6">
+<div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden bg-cover bg-center" data-alt="A sharp, editorial headshot of a successful professional male in his 40s, with a clean-shaven look and an air of confidence. The background is a sophisticated dark neutral gray. The lighting is soft and flattering, emphasizing a healthy, athletic vitality." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBw_3rv6iQpevoBh9JtEwjMBPAY6rrhPYWdqLBl98hP9KfIjuhZ0XDyE3mgjEtNcFfB7GFjyASVZNFF9ddN1cxZqVAWPWtG9p8J5Z1twEjZ2zTlbuXdME7Pj4_r7TWXw5ap2ALmP5zyMJwoByq3xmF0wywZiWuz3NUTbnRWATqMsPvgB-PxyqD0d935_4-8UNUIrWjb-5CQYNw-WffYNqQ0v9CcFqmFpibLJOiI8swGVAyR5gVxloLxm71h52Im0YQNAFFFRqVooOQP')"></div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface font-bold uppercase">Julian V.</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest">Tech Executive</p>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="glass-card p-10 rounded-xl relative border-t-2 border-t-primary">
+<div class="absolute -top-6 left-10 w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold text-2xl">“</div>
+<div class="mb-10">
+<div class="flex gap-1 text-primary mb-6">
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic leading-relaxed">
+                        "Walking into Lithe Fit Nest feels like entering a private club. It's the first gym where I actually look forward to the atmosphere as much as the workout."
+                    </p>
+</div>
+<div class="flex items-center gap-4 border-t border-white/5 pt-6">
+<div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden bg-cover bg-center" data-alt="An elegant editorial portrait of a woman in her 30s with a modern, minimalist aesthetic. She possesses a glow of wellness and fitness. The photo is styled like a luxury lifestyle magazine feature, with soft focus on a high-end architectural background. Color palette is black, white, and subtle gold tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAlym_v_eBKWfwvy5eVci5kZMUyFizvDAxgX28M0uDzlpZgNBuapCi-ewO2BPyT4n7_55Y-qqYO_iU9g-nOz84849GpifQqWcKfSjaiwO3eAC7oLlaVKd11Y7F_g7ErMX_cZgV9uQVQUxjtOV9GnBIP2F2ZZQzOHOVZLAxmuNxnO-pyXqlCV8Gvhb5MA1EWt2hJYUtYMG5LroYhcAER3EtCF9oo2Hr5PlzwXDC1K6TdRc_c-tClEchGx1DdDZCDdsnK9E0pSiVjBTMk')"></div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface font-bold uppercase">Elena R.</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest">Fashion Designer</p>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="glass-card p-10 rounded-xl relative">
+<div class="absolute -top-6 left-10 w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold text-2xl">“</div>
+<div class="mb-10">
+<div class="flex gap-1 text-primary mb-6">
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic leading-relaxed">
+                        "The owner-led training changed everything. Having an expert who truly understands the biomechanics of movement has prevented injuries and maximized my gains."
+                    </p>
+</div>
+<div class="flex items-center gap-4 border-t border-white/5 pt-6">
+<div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden bg-cover bg-center" data-alt="A rugged and athletic portrait of a man in his early 50s, looking lean and healthy. He is dressed in premium black athletic apparel. The setting is a minimalist, dimly lit space with a single beam of light emphasizing his posture. The style is cinematic, dramatic, and refined." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAi1q8m1dgjF_MoZv0ZfBEaH8jp0O4-QfX8u87XZLYFpExr4-18AuE5fPZgNctrlUTQhIZptmBvBIfl62omPj03YHNkxku9OIkCFkRrM9ez7W5K-d4d3NggvVFAdnHijCEF0WxBYalGWtW-jsu54K-8Af6H5I-ez8m41Z_WeiQ3dCrxTpjR0QA3kCbEh_b1tN6RrH5M8yMSyo95PRgQc1NHzzOC86IOuz4MbHIAfELHnGaT0TniM5lfPjjc9uxPk6K5eqZhWRb_fszt')"></div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface font-bold uppercase">Marcus T.</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest">Venture Capitalist</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-section-gap bg-surface-container-low">
+<div class="px-margin-mobile md:px-margin-desktop max-w-3xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="font-label-caps text-label-caps text-primary tracking-[0.3em] uppercase mb-4">Inquiries</h2>
+<h3 class="font-headline-xl text-headline-xl text-on-surface">Frequently Asked Questions</h3>
+</div>
+<div class="space-y-4">
+<!-- FAQ Item -->
+<details class="group glass-card rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden border border-white/5 hover:border-primary/20 transition-all">
+<summary class="flex items-center justify-between p-8 cursor-pointer list-none">
+<h4 class="font-headline-lg text-headline-lg text-on-surface text-xl">How does Owner-Supervised Training work?</h4>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant font-body-md leading-relaxed border-t border-white/5 pt-6">
+                        Our founders are personally involved in designing and monitoring your fitness journey. They oversee training protocols, conduct periodic biometric assessments, and ensure our coaches maintain the "Lithe Standard" of excellence in every session.
+                    </div>
+</details>
+<details class="group glass-card rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden border border-white/5 hover:border-primary/20 transition-all">
+<summary class="flex items-center justify-between p-8 cursor-pointer list-none">
+<h4 class="font-headline-lg text-headline-lg text-on-surface text-xl">Is there a cap on membership?</h4>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant font-body-md leading-relaxed border-t border-white/5 pt-6">
+                        Yes. To maintain an atmosphere of exclusivity and ensure that every member has unobstructed access to our facilities and experts, we strictly limit our total membership count.
+                    </div>
+</details>
+<details class="group glass-card rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden border border-white/5 hover:border-primary/20 transition-all">
+<summary class="flex items-center justify-between p-8 cursor-pointer list-none">
+<h4 class="font-headline-lg text-headline-lg text-on-surface text-xl">What facilities are included in the recovery suite?</h4>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant font-body-md leading-relaxed border-t border-white/5 pt-6">
+                        Our recovery suite includes state-of-the-art infrared saunas, cryotherapy chambers, compression therapy lounges, and a meditation zone designed for neural down-regulation.
+                    </div>
+</details>
+<details class="group glass-card rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden border border-white/5 hover:border-primary/20 transition-all">
+<summary class="flex items-center justify-between p-8 cursor-pointer list-none">
+<h4 class="font-headline-lg text-headline-lg text-on-surface text-xl">Do you offer nutritional support?</h4>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant font-body-md leading-relaxed border-t border-white/5 pt-6">
+                        Membership includes a customized nutritional architecture plan, including meal timing strategies and supplement recommendations based on your bloodwork and training load.
+                    </div>
+</details>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-section-gap border-t border-surface-container-highest">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-5 space-y-8">
+<div class="flex items-center gap-4">
+<img alt="LITHE FIT NEST Logo" class="w-12 h-12 object-contain grayscale brightness-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACbrPtoxBqMUWrYhkpSoVTQeexhAnqj2A4-bVJ9XG30OKfrqjFFqU3mOiPRwom5Nd4RAQEZyr74uwT11ZpfO2LmY2x-IwYja3N3XDRocHtndJhhpVm4iJ_2kxsYTxmbT70KcbnCc1aks4cbikzRqZ6OGT9Ue9DLi5uK7WyF1rBk2__ldm7F1y_VhP_gaYd6NpfxQwKzNi3Yx5KOEm0qzDjJ-2Pn0ppLtid2inHu4y8KF-5xV0_z6H6NprRM7Ax30TQYBcRPct9PId0"/>
+<span class="font-headline-xl text-headline-xl font-bold text-primary uppercase">LITHE FIT NEST</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+                    An elite fitness sanctuary where high-performance engineering meets bespoke luxury hospitality. Redefining the standard of modern achievement.
+                </p>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">YouTube</a>
+</div>
+</div>
+<div class="md:col-span-2 space-y-6">
+<h5 class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Explore</h5>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Philosophy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Facilities</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Membership</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Elite Coaching</a></li>
+</ul>
+</div>
+<div class="md:col-span-2 space-y-6">
+<h5 class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Privacy</h5>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Cookies</a></li>
+</ul>
+</div>
+<div class="md:col-span-3 space-y-6">
+<h5 class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Location</h5>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    2/30/11, Ruby Avenue,<br/>Coimbatore, India
+                </p>
+<p class="font-body-md text-body-md text-primary">
+                    contact@lithefitnest.com<br/>+91 98765 43210
+                </p>
+</div>
+<div class="md:col-span-12 pt-16 border-t border-white/5 flex flex-col md:flex-row justify-between gap-4">
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase">© 2024 LITHE FIT NEST. ALL RIGHTS RESERVED.</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase opacity-50">Handcrafted for Excellence</p>
+</div>
+</div>
+</footer>
+<!-- Sticky CTA -->
+<div class="fixed bottom-8 right-8 z-[100] flex flex-col gap-4">
+<!-- Call Action -->
+<a class="group relative flex items-center justify-center w-16 h-16 bg-surface-container-high rounded-full gold-rim shadow-2xl hover:scale-110 transition-all duration-300" href="tel:+919876543210">
+<span class="material-symbols-outlined text-primary text-2xl group-hover:scale-110 transition-transform">call</span>
+<span class="absolute right-full mr-4 bg-primary text-on-primary font-label-caps text-[10px] px-3 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap uppercase tracking-widest font-bold">Inquire Now</span>
+</a>
+<!-- WhatsApp Action -->
+<a class="group relative flex items-center justify-center w-16 h-16 bg-primary text-on-primary rounded-full shadow-2xl hover:scale-110 transition-all duration-300" href="https://wa.me/919876543210">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+<path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.538-2.961-2.654-.087-.116-.708-.941-.708-1.795s.448-1.273.607-1.446c.159-.174.346-.217.462-.217s.231.001.332.005c.109.004.253-.041.397.303.145.348.491 1.2.535 1.289.043.087.072.188.014.303-.058.116-.087.188-.173.289l-.26.303c-.087.087-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.044c.101-.116.433-.506.549-.68.116-.174.231-.145.39-.087s1.011.477 1.184.564c.174.087.289.13.332.202.045.072.045.419-.1.824z"></path>
+</svg>
+<span class="absolute right-full mr-4 bg-surface-container-high text-primary font-label-caps text-[10px] px-3 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap uppercase tracking-widest font-bold border border-primary/30">WhatsApp Elite Support</span>
+</a>
+</div>
+<script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('translate-y-10');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'translate-y-10', 'opacity-0');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
